@@ -129,8 +129,7 @@ The Autonomous Robot Car project provides valuable hands-on experience
 in designing and developing an Arduino-based robotic system.
 
 By combining programming, electronic circuits, sensors, 
-and motor control, the team develops a better understanding 
-of autonomous navigation.
+and motor control, the team develops a better understanding of autonomous navigation.
 
 The project also highlights the importance of systematic testing, 
 troubleshooting, and teamwork when developing a reliable robotic system.
